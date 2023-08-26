@@ -3,4 +3,4 @@
 
 
 
-![Axial Flux generator designer](https://raw.githubusercontent.com/barionleg/froide/gh-pages/img/froide_129.gif)(https://github.com/aibolem/maggen)
+[![Axial Flux generator designer](https://raw.githubusercontent.com/barionleg/froide/gh-pages/img/froide_129.gif)](https://github.com/aibolem/maggen)
