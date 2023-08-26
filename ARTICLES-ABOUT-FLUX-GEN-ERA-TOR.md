@@ -30,3 +30,8 @@
 
 Рахман Э., Нодже А. Полупроводниковая термоэмоника для солнечных элементов следующего поколения: усиленная фотонами или чистая термоэмоника? Nat Commun  12,  4622 (2021). https://doi.org/10.1038/s41467-021-24891-2
 [Использование теплопотерь с помощью термоэлектроники](https://www.pv-magazine.com/2021/08/10/harnessing-heat-loss-with-thermionics/) (журнал PV, 10 августа)
+
+
+[other](https://www.semanticscholar.org/paper/Design-of-an-Axial-Flux-Permanent-Magnet-Generator-Lee-Koo/8009a58e627ad7307d4d12f264dad558413e48e9)
+
+![image](https://github.com/aibolem/dbrein/assets/102619282/400a7e30-8f7e-4dbd-bd58-27443b80af78)
