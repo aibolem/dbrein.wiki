@@ -1,5 +1,12 @@
 Welcome to the dbrein wiki!
 
+https://aibolem.github.io/dbrein/FrontEnd/indnex5.html
+
+notes instead
+
+[![image](https://github.com/aibolem/dbrein/assets/102619282/dbb12122-5d14-410a-bf35-676c9198160e)](https://aibolem.github.io/dbrein/FrontEnd/indnex5.html)
+
+
 
 https://aibolem.github.io/dbrein/images/dbrein_transparent-lanczos3.png
 
