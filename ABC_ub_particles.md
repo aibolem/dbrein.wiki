@@ -10,6 +10,6 @@ https://barionleg.github.io/ABC_ub_particles/index2.html
 
 https://barionleg.github.io/ABC_ub_particles/index.html
 
-![image](https://github.com/user-attachments/assets/c24291dd-875a-427e-9a90-479e98275ed1)
+![image](https://github.com/user-attachments/assets/6746d2e2-47a0-492c-a8c6-a2b0d24b5841)
 
 
