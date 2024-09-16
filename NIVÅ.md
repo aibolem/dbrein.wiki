@@ -1,7 +1,7 @@
 [Welcome to the dbrein wiki!
 ](https://github.com/aibolem/dbrein/wiki)
 
-# NIVÅ [offroad]
+# NIVÅ [, men offroad ⏸]
 
 https://aibolem.github.io/dbrein/niva/index.html
 
