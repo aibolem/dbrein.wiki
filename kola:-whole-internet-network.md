@@ -1,6 +1,11 @@
 https://github.com/aibolem/dbrein/wiki
 
+detaljerad explication leater 
+
 https://aibolem.github.io/dbrein/cola/index.html
+
+![image](https://github.com/user-attachments/assets/b89ef944-edd8-4b6f-be85-f598d594c2c0)
+
 
 # [CAßiჼ' 🛰;](https://www.youtube.com/watch?v=svmGxFaGILY)  🎰 სხვაა 
 
