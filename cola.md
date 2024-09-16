@@ -2,7 +2,7 @@ https://github.com/aibolem/dbrein/wiki
 
 https://aibolem.github.io/dbrein/cola/index.html
 
-# [CAßiჼ' 🛰](https://www.youtube.com/watch?v=svmGxFaGILY)  🎰 სხვაა 
+# [CAßiჼ' 🛰;](https://www.youtube.com/watch?v=svmGxFaGILY)  🎰 სხვაა 
 
 https://www.youtube.com/watch?v=svmGxFaGILY
 
