@@ -1,6 +1,8 @@
 [Welcome to the PainterPalette wiki!
 ](https://github.com/barionleg/PainterPalette/wiki)
 
+![image](https://github.com/user-attachments/assets/e8368f49-602b-47fa-aebd-aeadaa9c1434)
+
 see: https://github.com/composarc/canvas-sketch/wiki
 
 see: https://github.com/barionleg/gans-converting-photos-to-Monet-Style-paintings-using-gans/wiki
