@@ -1,5 +1,7 @@
 ## [Welcome to the dbrein/mzSVg wiki!](https://github.com/aibolem/dbrein/wiki/mzSVg)
 
+lokalt: L:/Clones_github/mzSVg/mz-svg-main/
+
 location:  https://github.com/aibolem/dbrein/tree/main/mzSVg
 
 very important, but not vertigt ...
