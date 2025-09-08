@@ -1,5 +1,4 @@
-[Welcome to the dbrein wiki!
-](https://github.com/aibolem/dbrein/wiki)
+[Welcome to the dbrein wiki!](https://github.com/aibolem/dbrein/wiki)
 
 https://barionleg.github.io/ABC_ub_particles/parisdb.html
 
